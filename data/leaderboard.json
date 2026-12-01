@@ -8,11 +8,16 @@
   "fullUsernames": false,
   "prizePool": 1000,
   "prizes": [
-    400,
-    240,
-    160,
-    120,
-    80
+    500,
+    200,
+    125,
+    75,
+    50,
+    15,
+    10,
+    10,
+    10,
+    5
   ],
   "boardSize": 25,
   "totalWagered": 3858.97,
@@ -25,56 +30,56 @@
       "masked": "Ju*****ty",
       "hash": "5e7091c445cad317",
       "wagered": 1612.94,
-      "prize": 400
+      "prize": 500
     },
     {
       "rank": 2,
       "masked": "Ri*******t2",
       "hash": "0b0a118ef5542e04",
       "wagered": 1464.08,
-      "prize": 240
+      "prize": 200
     },
     {
       "rank": 3,
       "masked": "ma*******69",
       "hash": "d51c7b5bbc625c75",
       "wagered": 306.62,
-      "prize": 160
+      "prize": 125
     },
     {
       "rank": 4,
       "masked": "St**********60",
       "hash": "be5911dfda223c79",
       "wagered": 234.21,
-      "prize": 120
+      "prize": 75
     },
     {
       "rank": 5,
       "masked": "Ke*****ps",
       "hash": "7c81141dc52b80b1",
       "wagered": 206.16,
-      "prize": 80
+      "prize": 50
     },
     {
       "rank": 6,
       "masked": "do*******jo",
       "hash": "12549eb203d94371",
       "wagered": 17.38,
-      "prize": 0
+      "prize": 15
     },
     {
       "rank": 7,
       "masked": "j***x",
       "hash": "009bb331d3fd03df",
       "wagered": 14.93,
-      "prize": 0
+      "prize": 10
     },
     {
       "rank": 8,
       "masked": "Po***ap",
       "hash": "9c43543769951b21",
       "wagered": 2.67,
-      "prize": 0
+      "prize": 10
     }
   ]
 }
