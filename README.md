@@ -35,8 +35,8 @@ The board therefore keeps working if the API is down, and costs nothing to serve
 | --- | --- |
 | Affiliate code | `POTTY` |
 | Referral link | https://rainbet.com?r=potty |
-| Prize pool | $1,000 across 5 places |
-| Split | 1st $400 · 2nd $240 · 3rd $160 · 4th $120 · 5th $80 |
+| Prize pool | $1,000 across 10 places |
+| Split | 1st $500 · 2nd $200 · 3rd $125 · 4th $75 · 5th $50 · 6th $15 · 7th $10 · 8th $10 · 9th $10 · 10th $5 |
 | Cycle | Calendar month — 1st to the last day of the month |
 | First cycle | 2026-09-01 — earlier months are never shown as past winners |
 | Timezone | Europe/London |
