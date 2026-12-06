@@ -13,72 +13,72 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 42839.04,
+  "totalWagered": 46551.12,
   "playerCount": 11,
-  "cacheUpdatedAt": "2026-12-05 06:56:49",
-  "updatedAt": "2026-12-05T06:56:49.366Z",
+  "cacheUpdatedAt": "2026-12-06 03:40:35",
+  "updatedAt": "2026-12-06T03:40:35.698Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Ju*****ty",
       "hash": "5e7091c445cad317",
-      "wagered": 33223.13,
+      "wagered": 33253.07,
       "prize": 25
     },
     {
       "rank": 2,
       "masked": "Ri*******t2",
       "hash": "0b0a118ef5542e04",
-      "wagered": 5465.71,
+      "wagered": 6163.32,
       "prize": 15
     },
     {
       "rank": 3,
       "masked": "St**********60",
       "hash": "be5911dfda223c79",
-      "wagered": 2104.7,
+      "wagered": 5050.6,
       "prize": 10
     },
     {
       "rank": 4,
-      "masked": "Ke*****ps",
-      "hash": "7c81141dc52b80b1",
-      "wagered": 764.75,
+      "masked": "ma*******69",
+      "hash": "d51c7b5bbc625c75",
+      "wagered": 769.85,
       "prize": 0
     },
     {
       "rank": 5,
-      "masked": "ma*******69",
-      "hash": "d51c7b5bbc625c75",
-      "wagered": 763.9,
+      "masked": "Ke*****ps",
+      "hash": "7c81141dc52b80b1",
+      "wagered": 769.03,
       "prize": 0
     },
     {
       "rank": 6,
       "masked": "Bo********99",
       "hash": "791b64e7e8a67f3f",
-      "wagered": 406.57,
+      "wagered": 414.12,
       "prize": 0
     },
     {
       "rank": 7,
+      "masked": "do*******jo",
+      "hash": "12549eb203d94371",
+      "wagered": 45.81,
+      "prize": 0
+    },
+    {
+      "rank": 8,
       "masked": "Gr*****ty",
       "hash": "66b8aba205fb3892",
       "wagered": 37.23,
       "prize": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "masked": "j***x",
       "hash": "009bb331d3fd03df",
-      "wagered": 29.86,
-      "prize": 0
-    },
-    {
-      "rank": 9,
-      "masked": "do*******jo",
-      "hash": "12549eb203d94371",
-      "wagered": 25.64,
+      "wagered": 30.57,
       "prize": 0
     },
     {
