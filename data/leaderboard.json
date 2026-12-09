@@ -20,16 +20,16 @@
     5
   ],
   "boardSize": 25,
-  "totalWagered": 48387.41,
+  "totalWagered": 55551.74,
   "playerCount": 13,
-  "cacheUpdatedAt": "2026-12-08 10:28:43",
-  "updatedAt": "2026-12-08T10:28:44.007Z",
+  "cacheUpdatedAt": "2026-12-09 07:27:15",
+  "updatedAt": "2026-12-09T07:27:15.416Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Ju*****ty",
       "hash": "5e7091c445cad317",
-      "wagered": 30710.19,
+      "wagered": 30932.26,
       "prize": 500
     },
     {
@@ -41,30 +41,30 @@
     },
     {
       "rank": 3,
-      "masked": "St**********60",
-      "hash": "be5911dfda223c79",
-      "wagered": 5567.58,
+      "masked": "Ke*****ps",
+      "hash": "7c81141dc52b80b1",
+      "wagered": 7175.39,
       "prize": 125
     },
     {
       "rank": 4,
-      "masked": "ma*******69",
-      "hash": "d51c7b5bbc625c75",
-      "wagered": 2398.92,
+      "masked": "St**********60",
+      "hash": "be5911dfda223c79",
+      "wagered": 5996.49,
       "prize": 75
     },
     {
       "rank": 5,
-      "masked": "Ke*****ps",
-      "hash": "7c81141dc52b80b1",
-      "wagered": 842.69,
+      "masked": "ma*******69",
+      "hash": "d51c7b5bbc625c75",
+      "wagered": 2398.92,
       "prize": 50
     },
     {
       "rank": 6,
       "masked": "Bo********99",
       "hash": "791b64e7e8a67f3f",
-      "wagered": 413.92,
+      "wagered": 553.63,
       "prize": 15
     },
     {
@@ -78,21 +78,21 @@
       "rank": 8,
       "masked": "do*******jo",
       "hash": "12549eb203d94371",
-      "wagered": 76.94,
+      "wagered": 91.79,
       "prize": 10
     },
     {
       "rank": 9,
-      "masked": "j***x",
-      "hash": "009bb331d3fd03df",
-      "wagered": 39.7,
+      "masked": "Po***ap",
+      "hash": "9c43543769951b21",
+      "wagered": 44.05,
       "prize": 10
     },
     {
       "rank": 10,
-      "masked": "Po***ap",
-      "hash": "9c43543769951b21",
-      "wagered": 18.02,
+      "masked": "j***x",
+      "hash": "009bb331d3fd03df",
+      "wagered": 39.76,
       "prize": 5
     },
     {
