@@ -13,58 +13,58 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 2094.64,
-  "playerCount": 8,
-  "cacheUpdatedAt": "2026-12-16 11:27:44",
-  "updatedAt": "2026-12-16T11:27:44.322Z",
+  "totalWagered": 4825.41,
+  "playerCount": 10,
+  "cacheUpdatedAt": "2026-12-17 02:59:22",
+  "updatedAt": "2026-12-17T02:59:22.249Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "St**********60",
-      "hash": "be5911dfda223c79",
-      "wagered": 1602.22,
+      "masked": "Ke*****ps",
+      "hash": "7c81141dc52b80b1",
+      "wagered": 2744.96,
       "prize": 25
     },
     {
       "rank": 2,
-      "masked": "Ke*****ps",
-      "hash": "7c81141dc52b80b1",
-      "wagered": 224.77,
+      "masked": "St**********60",
+      "hash": "be5911dfda223c79",
+      "wagered": 1721.73,
       "prize": 15
     },
     {
       "rank": 3,
       "masked": "Ju*****ty",
       "hash": "5e7091c445cad317",
-      "wagered": 187.3,
+      "wagered": 190.93,
       "prize": 10
     },
     {
       "rank": 4,
       "masked": "do*******jo",
       "hash": "12549eb203d94371",
-      "wagered": 62.69,
+      "wagered": 118.17,
       "prize": 0
     },
     {
       "rank": 5,
       "masked": "ma*******69",
       "hash": "d51c7b5bbc625c75",
-      "wagered": 8.16,
+      "wagered": 37.35,
       "prize": 0
     },
     {
       "rank": 6,
       "masked": "Ri*******t2",
       "hash": "0b0a118ef5542e04",
-      "wagered": 4.81,
+      "wagered": 7.05,
       "prize": 0
     },
     {
       "rank": 7,
       "masked": "Bo********99",
       "hash": "791b64e7e8a67f3f",
-      "wagered": 4.34,
+      "wagered": 4.42,
       "prize": 0
     },
     {
@@ -72,6 +72,20 @@
       "masked": "j***x",
       "hash": "009bb331d3fd03df",
       "wagered": 0.34,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "Po***ap",
+      "hash": "9c43543769951b21",
+      "wagered": 0.23,
+      "prize": 0
+    },
+    {
+      "rank": 10,
+      "masked": "Ni****88",
+      "hash": "fd8070540a70e21c",
+      "wagered": 0.22,
       "prize": 0
     }
   ]
