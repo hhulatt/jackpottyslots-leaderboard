@@ -20,65 +20,65 @@
     5
   ],
   "boardSize": 25,
-  "totalWagered": 99262.69,
+  "totalWagered": 107731.66,
   "playerCount": 14,
-  "cacheUpdatedAt": "2026-12-24 05:33:13",
-  "updatedAt": "2026-12-24T05:33:13.135Z",
+  "cacheUpdatedAt": "2026-12-25 02:53:01",
+  "updatedAt": "2026-12-25T02:53:01.761Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Ke*****ps",
       "hash": "7c81141dc52b80b1",
-      "wagered": 35586.58,
+      "wagered": 39338.27,
       "prize": 500
     },
     {
       "rank": 2,
       "masked": "Ju*****ty",
       "hash": "5e7091c445cad317",
-      "wagered": 34765.04,
+      "wagered": 36749.62,
       "prize": 200
     },
     {
       "rank": 3,
-      "masked": "Ri*******t2",
-      "hash": "0b0a118ef5542e04",
-      "wagered": 12650.2,
+      "masked": "St**********60",
+      "hash": "be5911dfda223c79",
+      "wagered": 13242.23,
       "prize": 125
     },
     {
       "rank": 4,
-      "masked": "St**********60",
-      "hash": "be5911dfda223c79",
-      "wagered": 12599.96,
+      "masked": "Ri*******t2",
+      "hash": "0b0a118ef5542e04",
+      "wagered": 12656.63,
       "prize": 75
     },
     {
       "rank": 5,
       "masked": "ma*******69",
       "hash": "d51c7b5bbc625c75",
-      "wagered": 2545.3,
+      "wagered": 3036.39,
       "prize": 50
     },
     {
       "rank": 6,
-      "masked": "Bo********99",
-      "hash": "791b64e7e8a67f3f",
-      "wagered": 564.83,
+      "masked": "Ni****88",
+      "hash": "fd8070540a70e21c",
+      "wagered": 1791.36,
       "prize": 15
     },
     {
       "rank": 7,
-      "masked": "do*******jo",
-      "hash": "12549eb203d94371",
-      "wagered": 256.75,
+      "masked": "Bo********99",
+      "hash": "791b64e7e8a67f3f",
+      "wagered": 564.83,
       "prize": 10
     },
     {
       "rank": 8,
-      "masked": "Ni****88",
-      "hash": "fd8070540a70e21c",
-      "wagered": 198.46,
+      "masked": "do*******jo",
+      "hash": "12549eb203d94371",
+      "wagered": 256.75,
       "prize": 10
     },
     {
